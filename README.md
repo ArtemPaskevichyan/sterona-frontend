@@ -47,3 +47,9 @@ npm run build
 ```sh
 npm run lint
 ```
+## Сборка
+
+```
+npm ci
+npm run build-only
+```
